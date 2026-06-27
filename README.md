@@ -4,8 +4,7 @@ Ovidius is a Python script which will select certain strings from a large text c
 
 Version 0.5. Status: unfinished, proof of concept, design completed.
 
-Motivation: During my own feminizing voice training, I had to read the same page of phrases over and over again to practice nasal resonance. This was boring, and I decided to find more material, 
-
+Motivation: During my own feminizing voice training, I had to read the same page of phrases over and over again to practice nasal resonance. This was boring, and I decided to find more material, using a large corpus of existing texts in order to find natural phrases.
 
 
 
